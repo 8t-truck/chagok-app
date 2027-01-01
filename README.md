@@ -1,7 +1,7 @@
 # 차곡차곡 — App (Android · iOS)
 
-> 웹 레포 [32_Wolgye-debugging-frontend](https://github.com/2026-KW-HACKATHON/32_Wolgye-debugging-frontend)의 커밋 기록을 이어받아 Capacitor로 감싼 앱 레포입니다. 화면(`src/`)은 웹 레포에서 고치고, 여기서는 `git fetch upstream && git merge upstream/main`으로 가져옵니다.
-> 처음 한 번: `git remote add upstream https://github.com/2026-KW-HACKATHON/32_Wolgye-debugging-frontend.git`
+> 웹 레포 [chagok-web](https://github.com/Team-chagok/chagok-web)의 커밋 기록을 이어받아 Capacitor로 감싼 앱 레포입니다. 화면(`src/`)은 웹 레포에서 고치고, 여기서는 `git fetch upstream && git merge upstream/main`으로 가져옵니다.
+> 처음 한 번: `git remote add upstream https://github.com/Team-chagok/chagok-web.git`
 
 빌라 골목 주차를 관리하는 앱 **차곡차곡**의 프론트엔드입니다. Figma 와이어프레임을 바탕으로 React와 MUI로 만든 모바일 웹이며, Vercel로 배포합니다.
 2026 KW HACKATHON 32조 **월계디버깅** — 프론트엔드 담당 김민솔, 이효재.
