@@ -4,6 +4,9 @@ import { CssBaseline, ThemeProvider } from '@mui/material'
 import './index.css'
 import App from './App.tsx'
 import { theme } from './theme'
+import { setupNativeApp } from './nativeApp'
+
+setupNativeApp()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

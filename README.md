@@ -1,4 +1,7 @@
-# 차곡차곡 — Frontend
+# 차곡차곡 — App (Android · iOS)
+
+> 웹 레포 [32_Wolgye-debugging-frontend](https://github.com/2026-KW-HACKATHON/32_Wolgye-debugging-frontend)의 커밋 기록을 이어받아 Capacitor로 감싼 앱 레포입니다. 화면(`src/`)은 웹 레포에서 고치고, 여기서는 `git fetch upstream && git merge upstream/main`으로 가져옵니다.
+> 처음 한 번: `git remote add upstream https://github.com/2026-KW-HACKATHON/32_Wolgye-debugging-frontend.git`
 
 빌라 골목 주차를 관리하는 앱 **차곡차곡**의 프론트엔드입니다. Figma 와이어프레임을 바탕으로 React와 MUI로 만든 모바일 웹이며, Vercel로 배포합니다.
 2026 KW HACKATHON 32조 **월계디버깅** — 프론트엔드 담당 김민솔, 이효재.
@@ -45,6 +48,16 @@ npm run dev
 
 - 개발용 화면 선택 메뉴: `http://localhost:5173/?preview=1#home`
 - 검사: `npm run build`(타입·빌드), `npm run lint`, `npm run test:parking` 등 `test:*` 스크립트
+
+## 앱 (Android · iOS)
+
+웹과 같은 코드를 [Capacitor](https://capacitorjs.com/docs)로 감싼 앱입니다. 화면은 `src/`만 고치면 웹과 앱에 함께 반영됩니다.
+
+- 준비물: Node 24 이상, Android는 Android Studio, iOS는 Mac과 Xcode 27 이상
+- `npm run app:android` / `npm run app:ios`: 빌드 결과를 앱에 복사하고 Android Studio / Xcode를 엽니다.
+- 앱 설정은 `capacitor.config.ts`, Android 뒤로가기 처리는 `src/nativeApp.ts`, 아이콘 원본은 `assets/`에 있습니다. 아이콘을 바꾼 뒤에는 `npx @capacitor/assets generate --android --ios`를 실행합니다.
+- 서버 모드로 빌드할 때 `VITE_API_BASE_URL`에는 `https://` 전체 주소를 넣습니다. 앱에는 Vercel 프록시가 없어 `/api/v1`만으로는 연결되지 않습니다.
+- 백엔드 `CORS_ORIGINS`에 `https://localhost`(Android)와 `capacitor://localhost`(iOS)를 추가해야 합니다.
 
 ## 목 모드와 서버 모드
 
